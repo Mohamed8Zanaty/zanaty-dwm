@@ -1,0 +1,6 @@
+#!/bin/sh
+base="$HOME/Projects/zanaty-dwm/config/emerald-midnight"
+export XDG_CONFIG_DIRS="$base/dolphin-defaults:${XDG_CONFIG_DIRS:-/etc/xdg}"
+export XDG_DATA_DIRS="$base/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+export QT_QPA_PLATFORMTHEME=kde
+exec /usr/bin/dolphin -stylesheet "$base/dolphin.qss" "$@"

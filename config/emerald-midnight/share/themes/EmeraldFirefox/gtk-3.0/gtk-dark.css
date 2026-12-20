@@ -1,0 +1,15 @@
+@import url("../../EmeraldMidnight/gtk-3.0/gtk-dark.css");
+
+/* Only the Firefox launcher selects this GTK theme. */
+window.solid-csd decoration, .solid-csd decoration,
+window.csd decoration, window.csd decoration:backdrop,
+window.solid-csd decoration:backdrop, .solid-csd decoration:backdrop,
+decoration, decoration:backdrop {
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-image: none;
+  background-color: #080d0c;
+}

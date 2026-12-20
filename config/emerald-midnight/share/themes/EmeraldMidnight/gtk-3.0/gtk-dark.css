@@ -1,0 +1,38 @@
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-dark.css");
+
+@define-color theme_bg_color #101917;
+@define-color theme_fg_color #d4e5df;
+@define-color theme_base_color #080d0c;
+@define-color theme_text_color #d4e5df;
+@define-color theme_selected_bg_color #164d3d;
+@define-color theme_selected_fg_color #edfffa;
+@define-color accent_color #00dfa2;
+@define-color accent_bg_color #00dfa2;
+@define-color accent_fg_color #080d0c;
+@define-color borders #24332f;
+window.background, dialog.background, .background, notebook > header, toolbar, menubar, headerbar, popover > contents, menu {
+ background-image:none; background-color:#101917; color:#d4e5df; border-color:#24332f;
+}
+headerbar { box-shadow:inset 0 -1px #24332f; }
+.view, treeview.view, list, textview, textview text, entry, spinbutton, iconview, notebook > stack {
+ background-color:#080d0c; color:#d4e5df; border-color:#24332f;
+}
+.sidebar, .sidebar list { background-color:#0d1614; color:#d4e5df; }
+button, entry, spinbutton { border-radius:6px; border-color:#30443e; }
+button { background-image:none; background-color:#192824; color:#d4e5df; box-shadow:none; text-shadow:none; }
+button.flat { background-color:transparent; border-color:transparent; }
+button:hover, row:hover, menuitem:hover, modelbutton:hover { background-color:#1b382f; color:#edfffa; }
+entry:focus, button:focus { border-color:#00dfa2; }
+selection, .view:selected, row:selected, row:selected:hover, .sidebar row:selected, button:checked {
+ background-image:none; background-color:#164d3d; color:#edfffa;
+}
+button.suggested-action, switch:checked, progressbar progress, scale highlight {
+ background-image:none; background-color:#00dfa2; color:#080d0c; border-color:#00dfa2; text-shadow:none;
+}
+button.destructive-action { background-color:#a72747; color:#ffffff; }
+button:disabled, entry:disabled { color:#81958f; }
+notebook > header tab:checked { box-shadow:inset 0 -2px #00dfa2; color:#00dfa2; }
+scrollbar slider { background-color:#44675b; border-radius:8px; }
+scrollbar slider:hover { background-color:#00dfa2; }
+separator { background-color:#24332f; }
+link, button.link { color:#53e7be; }

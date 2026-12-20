@@ -1,0 +1,25 @@
+*.o
+*.tar.gz
+/dwm/dwm
+
+# Emerald backup files
+*.bak
+*.bak.*
+*.before-*
+*.orig
+*.rej
+*~
+
+# Build artifacts
+*.o
+dwm/dwm
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local files
+.env
+*.log

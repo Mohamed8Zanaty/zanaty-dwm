@@ -1,0 +1,4 @@
+#!/bin/sh
+export GTK_THEME=EmeraldFirefox
+export XDG_DATA_DIRS="$HOME/Projects/zanaty-dwm/config/emerald-midnight/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+exec /usr/bin/firefox "$@"
