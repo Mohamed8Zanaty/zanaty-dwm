@@ -38,15 +38,25 @@ The login screen is a theme preview. The desktop installer adds the X11 session 
 
 ## Installation
 
+### Quick install · v1.0.0
+
+For a fresh installation on Void Linux, review [the installer](emerald-install.py) first. Run the following command as your desktop user with Git, Python 3 and sudo available.
+
+```bash
+git clone --branch v1.0.0 --single-branch https://github.com/Mohamed8Zanaty/zanaty-dwm.git "$HOME/Projects/zanaty-dwm" && python3 "$HOME/Projects/zanaty-dwm/emerald-install.py" --install
+```
+
+This checks out the **v1.0.0** tag in detached HEAD mode. If the destination already contains files, cloning stops before the installer runs. Keep the checkout in place after installation. To review dependencies first, use the steps below.
+
+### Step-by-step installation
+
 Designed for **Void Linux with Xorg and runit**. The original machine is a Dell G3 3590 with Intel graphics and a GeForce GTX 1650. Keep another working desktop session available during setup.
 
 1. Start with Git, Python 3, XBPS, sudo, D-Bus, elogind and an X11-capable display manager. Install **JetBrainsMono Nerd Font** for the tag icons. Check that D-Bus and your display manager are running.
-2. Copy the HTTPS clone URL from GitHub's **Code** menu. Run these commands as your desktop user in Bash.
+2. Clone the release into the session directory.
 
 ```bash
-mkdir -p "$HOME/Projects"
-read -r -p "Repository HTTPS URL: " repo
-git clone -- "$repo" "$HOME/Projects/zanaty-dwm"
+git clone --branch v1.0.0 --single-branch https://github.com/Mohamed8Zanaty/zanaty-dwm.git "$HOME/Projects/zanaty-dwm"
 ```
 
 Keep the checkout at this exact location. If the directory already contains your own setup, back it up and review it before installing. The session runs the scripts and executable directly from this checkout.
